@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TaskFlow</title>
+</head>
+<body>
+    <h1>My Tasks 📝</h1>
+    
+    {% for task in tasks %}
+        <div>
+            <h3>{{ task.title }}</h3>
+            <p>{{ task.description }}</p>
+            <p>Completed: {{ task.completed }}</p>
+        </div>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
